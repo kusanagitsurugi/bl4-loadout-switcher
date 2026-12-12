@@ -14,7 +14,7 @@
 ## Требования (Dependencies)
 Для работы мода нужны:
 1. **Borderlands 4 PythonSDK (`oak2-sdk.zip`)** (`mods_base`, `console_mod_menu`, `keybinds`) — https://github.com/bl-sdk/oak2-mod-manager/releases/tag/v0.3
-2. **BL4 Live (`bl4_live`, `v0.10.31+`)** — https://www.nexusmods.com/borderlands4/mods/210 *(из комплекта Borderlands 4 Save Editor от SuperExboom; запускать сам редактор сохранений не требуется — нужна только папка `bl4_live`)*
+2. **BL4 Live (`bl4_live`, `v0.10.31+`)** — https://github.com/superexboom/Borderlands4-SaveEditor/releases *(из комплекта Borderlands 4 Save Editor от SuperExboom; запускать сам редактор сохранений не требуется — нужна только папка `bl4_live`)*
 
 ## Установка
 
@@ -30,7 +30,7 @@
    - `Borderlands 4\sdk_mods\mods_base.sdkmod`
 
 ### Шаг 2 — Установите BL4 Live (`bl4_live`)
-1. Скачайте **`BL4Live-v*.zip`** со страницы https://www.nexusmods.com/borderlands4/mods/210 и распакуйте архив.
+1. Скачайте **`BL4Live-v*.zip`** со страницы https://github.com/superexboom/Borderlands4-SaveEditor/releases и распакуйте архив.
 2. Скопируйте папку `bl4_live` в `Borderlands 4\sdk_mods\`.
 3. Проверьте путь к `__init__.py` (папку переименовывать нельзя):
    - Правильно: `Borderlands 4\sdk_mods\bl4_live\__init__.py`

@@ -13,7 +13,7 @@ Save up to **4 full build presets** per character and control everything with **
 
 ## Requirements
 1. **Borderlands 4 PythonSDK (`oak2-sdk.zip`)** (`mods_base`, `console_mod_menu`, `keybinds`) — https://github.com/bl-sdk/oak2-mod-manager/releases/tag/v0.3
-2. **BL4 Live (`bl4_live`, `v0.10.31+`)** — https://www.nexusmods.com/borderlands4/mods/210 *(from Borderlands 4 Save Editor by SuperExboom; you do NOT need to run the Save Editor itself — only the `bl4_live` mod folder is required)*
+2. **BL4 Live (`bl4_live`, `v0.10.31+`)** — https://github.com/superexboom/Borderlands4-SaveEditor/releases *(from Borderlands 4 Save Editor by SuperExboom; you do NOT need to run the Save Editor itself — only the `bl4_live` mod folder is required)*
 
 ## Installation
 
@@ -29,7 +29,7 @@ Save up to **4 full build presets** per character and control everything with **
    - `Borderlands 4\sdk_mods\mods_base.sdkmod`
 
 ### Step 2 — Install BL4 Live (`bl4_live`)
-1. Download **`BL4Live-v*.zip`** from https://www.nexusmods.com/borderlands4/mods/210 and extract it.
+1. Download **`BL4Live-v*.zip`** from https://github.com/superexboom/Borderlands4-SaveEditor/releases and extract it.
 2. Copy the `bl4_live` folder into `Borderlands 4\sdk_mods\`.
 3. Verify `__init__.py` is directly inside `bl4_live` (keep the folder name exact):
    - Correct: `Borderlands 4\sdk_mods\bl4_live\__init__.py`
