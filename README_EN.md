@@ -12,16 +12,34 @@ Save up to **4 full build presets** per character and control everything with **
 - **Bilingual Display (RU + EN):** All item, slot, and skill names are shown in Russian with original English names in parentheses.
 
 ## Requirements
-Make sure the following are installed and working:
-1. **Borderlands 4 PythonSDK (`pyunrealsdk`)** + **`mods_base`** + **`console_mod_menu`** (`mods_base.sdkmod`, `console_mod_menu.sdkmod`)
-2. **keybinds** (included in the standard SDK bundle)
-3. **bl4_live** (`v0.10.31+`, from *Borderlands 4 Save Editor* by SuperExboom) installed at `sdk_mods/bl4_live/`
+1. **Borderlands 4 PythonSDK (`oak2-sdk.zip`)** (`mods_base`, `console_mod_menu`, `keybinds`) — https://github.com/bl-sdk/oak2-mod-manager/releases/tag/v0.3
+2. **BL4 Live (`bl4_live`, `v0.10.31+`)** — https://www.nexusmods.com/borderlands4/mods/210 *(from Borderlands 4 Save Editor by SuperExboom; you do NOT need to run the Save Editor itself — only the `bl4_live` mod folder is required)*
 
 ## Installation
-1. Download the mod archive.
-2. Copy the `loadout_switcher` folder into your game's `sdk_mods` directory:
-   `<Game Folder>\Borderlands 4\sdk_mods\loadout_switcher\`
-   It should contain `__init__.py`, `catalog.py`, `notify.py`, `overlay.py`, `profiles.py`, `skills.py`, `swapper.py`, and `data\catalog.json`.
+
+### Step 1 — Install the Borderlands 4 PythonSDK
+1. Open the official Oak2 Mod Manager SDK release page: https://github.com/bl-sdk/oak2-mod-manager/releases/tag/v0.3
+2. Under **Assets**, download **`oak2-sdk.zip`** *(do not download the GitHub source-code archives)*.
+3. Locate the Borderlands 4 installation root — the folder that directly contains `Borderlands4.exe` (e.g. `...\SteamLibrary\steamapps\common\Borderlands 4\`).
+4. Extract `oak2-sdk.zip` directly into that **game root** and allow Windows to merge `OakGame` and `sdk_mods`. **Do not** extract `oak2-sdk.zip` into `sdk_mods`.
+5. Verify these files exist:
+   - `Borderlands 4\OakGame\Binaries\Win64\dsound.dll`
+   - `Borderlands 4\OakGame\Binaries\Win64\Plugins\unrealsdk.dll`
+   - `Borderlands 4\sdk_mods\__main__.py`
+   - `Borderlands 4\sdk_mods\mods_base.sdkmod`
+
+### Step 2 — Install BL4 Live (`bl4_live`)
+1. Download **`BL4Live-v*.zip`** from https://www.nexusmods.com/borderlands4/mods/210 and extract it.
+2. Copy the `bl4_live` folder into `Borderlands 4\sdk_mods\`.
+3. Verify `__init__.py` is directly inside `bl4_live` (keep the folder name exact):
+   - Correct: `Borderlands 4\sdk_mods\bl4_live\__init__.py`
+   - Incorrect: `Borderlands 4\sdk_mods\BL4Live-v0.10.31\bl4_live\__init__.py` or `Borderlands 4\sdk_mods\bl4_live\bl4_live\__init__.py`
+
+### Step 3 — Install Loadout Switcher
+1. Download `loadout_switcher-0.2.0-alpha.zip` and extract the `loadout_switcher` folder into `Borderlands 4\sdk_mods\`.
+2. Verify there is no extra nested folder:
+   - Correct: `Borderlands 4\sdk_mods\loadout_switcher\__init__.py` *(along with `catalog.py`, `notify.py`, `overlay.py`, `profiles.py`, `skills.py`, `swapper.py`, and `data\catalog.json`)*
+   - Incorrect: `Borderlands 4\sdk_mods\loadout_switcher\loadout_switcher\__init__.py`
 3. Launch the game — the mod is enabled automatically.
 
 ## How to Use
